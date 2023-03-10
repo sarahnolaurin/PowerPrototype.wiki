@@ -1,2 +1,33 @@
 ## My design question for this week is asking if I can make players feel powerful. 
 ### My strategy is to make the player first feel intimidated and weak as they try to the defeat the dragon, and then once they do, they expand in size and now intimidate the remaining dragons.
+
+### Notes from 6 playtesters:
+
+_Controls and Objective of the first part_:
+- Overall it felt intuitive and players were able to understand that they needed to shoot the orbs on the dragon.
+- The player definitely needs to have a body or be in third person to better communicate the feeling that the player grew and became a giant rather than feeling like they are flying. And of course had an effect from the dragon to the player in the first part to signal that the player earned the power to grow from it.
+- Players felt that the music in the first part definitely drives the point home that the player needs to kill the dragon.
+
+_Did players feel intimidated or weak in the first part?_
+- Most of the players felt intimidated in the first part, and felt like they weren't that powerful. It was a good amount of challenge, but it didn't make them feel weak.
+
+_Did players feel powerful or intimidating in the second part?_
+- Some people were confused or laughed at how the dragons were animating for running away. The dragon animation could have been the same walking animation, flying away or attacking the player. Some of the confusion is definitely due to the character not having a body themselves. 
+- Some players felt confused that the rest of the dragons spawned at once for the second part, and maybe having them looming in the background walking towards the player or flying above in the sky in the first part.
+- Some players felt in control and powerful like I wanted, but some others felt in control and at ease rather than powerful, like the dragons were their pets and could now command them. They did feel like if the progression from the first part to the second part was more gradual, then they could see themselves having this feeling of triumph and earning the power of being all powerful.  
+
+Likes/Dislikes/Comments/Suggestions:
+- Really liked the music.
+- Wants a cave with treasure to explore!
+- Several people would really like the ability to choose your weapon, maybe even choose your character.
+- The first part could definitely have more communication in terms of the particle response, someone thought it was smoke coming from the dragon. 
+- Would be nice if the dragon attacked you back.
+
+
+### Reflection on the result of the playtest:
+
+_What did you learn?_
+- 
+
+_If you were to continue working on the prototype, what changes would you make?_
+- 
