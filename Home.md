@@ -1,0 +1,2 @@
+## My design question for this week is asking if I can make players feel powerful. 
+### My strategy is to make the player first feel intimidated and weak as they try to the defeat the dragon, and then once they do, they expand in size and now intimidate the remaining dragons.
