@@ -35,4 +35,5 @@ _If you were to continue working on the prototype, what changes would you make?_
 - Add a body to the character.
 - Allow the player to stomp the dragons.
 - Have a proper pickup-able upgrade that triggers the growth of the player. 
+- Add more steps between the first part and the second part to add a more gradual and deserved feeling of powerfulness.
 - Maybe allow the player to choose their weapon for an easier time.
