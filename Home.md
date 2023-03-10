@@ -27,8 +27,12 @@ _Likes/Dislikes/Comments/Suggestions:_
 ### Reflection on the result of the playtest:
 
 _What did you learn?_
-- There were of course several elements in the way of truly make this prototype evoke a full feeling of powerfulness, but I didn't realize how much of an impact it had on the overall impression left on people.
-- I learned that there were quite a few people who were able to feel at ease rather than powerful or intimidating, and it seems like empowering/commanding while at ease might be a more achievable and more engaging feeling as a result.
+- There were of course several elements in the way of truly make this prototype evoke a full feeling of powerfulness, but I didn't realize how much of an impact it had on the overall impression left on people. For example, the transition from the first part to the second part was too jarring to be able to be properly impactful. Transitions between these feeling states have been somewhat difficult but I'm learning what the timing should be.
+- I learned that there were quite a few people who were able to feel at ease rather than powerful or intimidating, and it seems like empowering/commanding while at ease might be a more achievable and more engaging feeling as a result. 
 
 _If you were to continue working on the prototype, what changes would you make?_
-- 
+- Have the player defend a base, like a castle. -> So that it won't evoke the feeling of commanding the dragons as pets, you will still want to protect the castle. And also make the dragons keep attacking when the player grows.
+- Add a body to the character.
+- Allow the player to stomp the dragons.
+- Have a proper pickup-able upgrade that triggers the growth of the player. 
+- Maybe allow the player to choose their weapon for an easier time.
