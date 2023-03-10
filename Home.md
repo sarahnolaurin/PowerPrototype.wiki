@@ -16,7 +16,7 @@ _Did players feel powerful or intimidating in the second part?_
 - Some players felt confused that the rest of the dragons spawned at once for the second part, and maybe having them looming in the background walking towards the player or flying above in the sky in the first part.
 - Some players felt in control and powerful like I wanted, but some others felt in control and at ease rather than powerful, like the dragons were their pets and could now command them. They did feel like if the progression from the first part to the second part was more gradual, then they could see themselves having this feeling of triumph and earning the power of being all powerful.  
 
-Likes/Dislikes/Comments/Suggestions:
+_Likes/Dislikes/Comments/Suggestions:_
 - Really liked the music.
 - Wants a cave with treasure to explore!
 - Several people would really like the ability to choose your weapon, maybe even choose your character.
