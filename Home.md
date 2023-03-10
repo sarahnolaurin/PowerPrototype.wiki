@@ -27,7 +27,8 @@ Likes/Dislikes/Comments/Suggestions:
 ### Reflection on the result of the playtest:
 
 _What did you learn?_
-- 
+- There were of course several elements in the way of truly make this prototype evoke a full feeling of powerfulness, but I didn't realize how much of an impact it had on the overall impression left on people.
+- I learned that there were quite a few people who were able to feel at ease rather than powerful or intimidating, and it seems like empowering/commanding while at ease might be a more achievable and more engaging feeling as a result.
 
 _If you were to continue working on the prototype, what changes would you make?_
 - 
